@@ -1,0 +1,6 @@
+services:
+  web:
+    image: flowharbor-web:local
+    build:
+      context: ..
+      dockerfile: web/Dockerfile
